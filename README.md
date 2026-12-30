@@ -24,3 +24,6 @@ Il sito non contiene backend né necessita di un comando di build.
 
 ## Nota
 Il sito è una vetrina indipendente. BrickLink, BrickOwl e LEGO sono marchi dei rispettivi proprietari.
+
+
+Design update: clean, minimal layout with the decorative hero illustration, social graphic tile and store brick decoration removed.

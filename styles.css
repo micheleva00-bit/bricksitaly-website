@@ -80,3 +80,13 @@ body{font-family:'DM Sans',Arial,sans-serif;letter-spacing:-.01em}
  .social-section{grid-template-columns:1fr;gap:31px}.social-tile{min-height:255px;margin:0 8px;padding:21px}.footer{padding:32px 22px;gap:17px}.footer-links{gap:17px;font-size:11px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+/* Clean, minimal presentation: no decorative brick illustrations */
+.hero{min-height:0;grid-template-columns:minmax(0,760px);justify-content:center;background:#fff;padding-top:clamp(72px,10vw,130px);padding-bottom:clamp(72px,10vw,120px)}
+.hero-copy{max-width:760px}
+.hero h1{max-width:760px}
+.hero-lead{max-width:600px}
+.hero-art,.social-tile,.store-decoration{display:none!important}
+.social-section{grid-template-columns:minmax(0,760px);justify-content:center;gap:0}
+.social-copy{max-width:760px}
+@media(max-width:680px){.hero{min-height:0;padding:58px 22px 62px;background:#fff}.hero h1{max-width:100%}.social-section{grid-template-columns:1fr;gap:0}}
