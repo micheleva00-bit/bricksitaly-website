@@ -22,3 +22,6 @@ Sito vetrina statico, responsive e bilingue (IT/EN), pensato per indirizzare i v
 
 ## Pubblicazione
 Il sito non è ancora online e il dominio non è stato acquistato/configurato. Può essere pubblicato come sito statico su un hosting gratuito (es. Cloudflare Pages o GitHub Pages) dopo la revisione dei collegamenti e dei contenuti.
+
+
+Logo ufficiale: `assets/bricksitaly-logo.png`. Favicon: `assets/favicon.png`.
