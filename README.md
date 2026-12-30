@@ -1,27 +1,26 @@
-# BricksItaly Website — versione 1.0
+# BricksItaly Website — versione 3
 
-Sito vetrina statico, responsive e bilingue (IT/EN), pensato per indirizzare i visitatori verso BrickLink e BrickOwl e i canali social.
+Sito vetrina statico, responsive e bilingue (italiano/inglese), con restyling completo e logo originale.
 
 ## File
-- `index.html` — struttura e contenuti
-- `styles.css` — grafica responsive
-- `script.js` — selettore lingua e menu mobile
-- `assets/bricksitaly-logo.png` — riferimento grafico ricavato da un'immagine BricksItaly già disponibile
+- `index.html` — contenuti, struttura e metadati SEO
+- `styles.css` — grafica responsive, header centrato e componenti
+- `script.js` — selettore IT/EN con preferenza salvata e menu mobile
+- `assets/bricksitaly-logo.png` — logo originale BricksItaly
+- `assets/favicon.png` — favicon
 
-## Collegamenti inseriti
+## Collegamenti
 - BrickLink: https://store.bricklink.com/mikele.00#/shop
-- BrickOwl: https://www.brickowl.com/mystore (URL fornito; verificare che apra direttamente lo store corretto)
-- Social: https://tr.ee/KeNRK5ztnn (short link fornito; destinazione non verificata)
+- BrickOwl: https://www.brickowl.com/mystore
+- Social: https://tr.ee/KeNRK5ztnn
 
-## Prima della pubblicazione
-1. Confermare che il collegamento BrickOwl apra direttamente la vetrina BricksItaly.
-2. Verificare la destinazione dello short link social e, se possibile, sostituirlo con l'URL diretto Instagram.
-3. Sostituire il logo tipografico provvisorio con il file logo ufficiale pulito/trasparente, se disponibile.
-4. Aggiungere privacy/cookie policy solo se si attivano strumenti che raccolgono dati o cookie non tecnici.
-5. Collegare `bricksitaly.it` al provider di hosting scelto e configurare HTTPS, sitemap.xml e Search Console.
+## Pubblicazione su Render
+Creare un servizio **Static Site** collegato al repository GitHub. Impostare:
+- Branch: `main`
+- Build command: lasciare vuoto
+- Publish directory: `.`
 
-## Pubblicazione
-Il sito non è ancora online e il dominio non è stato acquistato/configurato. Può essere pubblicato come sito statico su un hosting gratuito (es. Cloudflare Pages o GitHub Pages) dopo la revisione dei collegamenti e dei contenuti.
+Il sito non contiene backend né necessita di un comando di build.
 
-
-Logo ufficiale: `assets/bricksitaly-logo.png`. Favicon: `assets/favicon.png`.
+## Nota
+Il sito è una vetrina indipendente. BrickLink, BrickOwl e LEGO sono marchi dei rispettivi proprietari.

@@ -3,7 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5c518">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="BricksItaly | LEGO® Parts & More">
+  <meta property="og:description" content="Pezzi LEGO®, minifigure, part-out selezionati e componenti vintage. Scopri BricksItaly.">
+  <meta property="og:image" content="https://bricksitaly.it/assets/bricksitaly-logo.png">
   <meta name="description" content="BricksItaly – LEGO® Parts & More. Scopri pezzi LEGO®, minifigure, part-out e pezzi vintage. Visita i nostri store su BrickLink e BrickOwl.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://bricksitaly.it/">
@@ -17,24 +20,23 @@
 <body>
   <div class="topline"></div>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="BricksItaly home">
-      <img class="brand-logo" src="assets/bricksitaly-logo.png" alt="BricksItaly – LEGO® Parts & More">
-    </a>
-    <nav class="desktop-nav" aria-label="Main navigation">
+    <button class="mobile-menu" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav class="desktop-nav" id="primary-nav" aria-label="Navigazione principale">
       <a href="#about" data-i18n="nav_about">Chi siamo</a>
-      <a href="#selection" data-i18n="nav_selection">La selezione</a>
-      <a href="#stores" data-i18n="nav_stores">I nostri store</a>
+      <a href="#selection" data-i18n="nav_selection">Cosa trovi</a>
+      <a href="#stores" data-i18n="nav_stores">I nostri negozi</a>
       <a href="#social" data-i18n="nav_social">Social</a>
     </nav>
+    <a class="brand brand-centered" href="#home" aria-label="BricksItaly – Home">
+      <img class="brand-logo" src="assets/bricksitaly-logo.png" alt="Logo originale BricksItaly">
+    </a>
     <div class="header-actions">
       <div class="language-switch" role="group" aria-label="Language">
         <button type="button" class="lang active" data-lang="it" aria-pressed="true">IT</button>
         <span>/</span>
         <button type="button" class="lang" data-lang="en" aria-pressed="false">EN</button>
       </div>
-      <a class="header-cta" href="#stores" data-i18n="header_cta">Visita gli store <span>↗</span></a>
     </div>
-    <button class="mobile-menu" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
   </header>
 
   <main>
@@ -87,7 +89,7 @@
 
     <section class="section selection-section" id="selection">
       <div class="section-heading">
-        <div><div class="section-kicker" data-i18n="selection_kicker">COSA PUOI TROVARE</div><h2 data-i18n="selection_title">La nostra selezione</h2></div>
+        <div><div class="section-kicker" data-i18n="selection_kicker">COSA PUOI TROVARE</div><h2 data-i18n="selection_title">Cosa trovi da BricksItaly</h2></div>
         <p data-i18n="selection_intro">Un assortimento pensato per chi costruisce, colleziona e cerca quel componente speciale.</p>
       </div>
       <div class="feature-grid">
@@ -128,7 +130,7 @@
   </main>
 
   <footer class="footer">
-    <a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/bricksitaly-logo.png" alt="BricksItaly – LEGO® Parts & More"></a>
+    <a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/bricksitaly-logo.png" alt="Logo originale BricksItaly"></a>
     <div class="footer-links"><a href="#about" data-i18n="nav_about">Chi siamo</a><a href="#stores" data-i18n="nav_stores">I nostri store</a><a href="https://tr.ee/KeNRK5ztnn" target="_blank" rel="noopener noreferrer" data-i18n="nav_social">Social</a></div>
     <p>© <span id="year"></span> BricksItaly. <span data-i18n="footer_rights">Tutti i diritti riservati.</span></p>
     <small data-i18n="disclaimer">BricksItaly è un negozio indipendente e non è affiliato né approvato da LEGO®.</small>
