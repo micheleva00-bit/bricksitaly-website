@@ -194,3 +194,20 @@ section.trust-strip#selection svg.trust-icon path{fill:none!important;stroke:#17
 section.trust-strip#selection svg.trust-icon path.icon-accent{fill:#ffd21f!important;stroke:#17191d!important}
 section.trust-strip#selection .trust-item span{font-size:14px!important;line-height:1.25!important;font-weight:800!important}
 @media(max-width:680px){section.trust-strip#selection{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px 16px!important;padding:24px 20px!important}section.trust-strip#selection .trust-item{gap:9px!important;font-size:12px!important}section.trust-strip#selection svg.trust-icon{width:34px!important;height:34px!important;min-width:34px!important;flex-basis:34px!important}section.trust-strip#selection .trust-item span{font-size:12px!important}}
+
+/* v6.5: use the exact user-approved category artwork */
+section.trust-strip#selection img.trust-icon-img{
+  display:block!important;
+  width:52px!important;
+  height:52px!important;
+  min-width:52px!important;
+  flex:0 0 52px!important;
+  object-fit:contain!important;
+  fill:initial!important;
+  stroke:initial!important;
+}
+@media(max-width:680px){
+  section.trust-strip#selection img.trust-icon-img{
+    width:42px!important;height:42px!important;min-width:42px!important;flex-basis:42px!important;
+  }
+}
