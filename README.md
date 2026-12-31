@@ -16,3 +16,10 @@ I quattro pulsanti social puntano attualmente al Linktree BricksItaly fornito da
 
 ## Pubblicazione
 Caricare i file della cartella nella root del repository GitHub, mantenendo la cartella `assets` e i suoi contenuti.
+
+
+## Marketplace buttons refinement
+Both BrickLink and BrickOwl buttons use a consistent light background with dark text and the exact marketplace logos supplied for this version.
+
+
+Marketplace button logos use the user-provided image assets (`bricklink-mark.png` and `brickowl-mark.png`).

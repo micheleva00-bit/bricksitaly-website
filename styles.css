@@ -158,3 +158,22 @@ body{background:#fff}
  .marketplace-social{grid-template-columns:1fr;gap:25px;padding:28px 18px 30px}.marketplace-callout h2{font-size:27px}.marketplace-callout p{font-size:14px;line-height:1.4;margin-bottom:17px}.store-buttons{flex-direction:column;align-items:stretch;gap:10px}.store-button{width:100%;max-width:none;min-height:60px;border-radius:12px}.store-button strong{font-size:18px}.social-callout{border-left:0;border-top:1px solid rgba(0,0,0,.22);padding:22px 0 0}.social-callout h2{font-size:25px;margin-bottom:16px}.social-icons{gap:15px}.social-icon{width:48px;height:48px}.social-icon svg{width:28px;height:28px}
  .footer{grid-template-columns:1fr;gap:16px;padding:28px 22px}.footer-links{flex-wrap:wrap}.footer p,.footer>small{grid-column:1}
 }
+
+/* V6 refinement: both marketplace buttons use the same light treatment */
+.hero-buttons .button-dark,
+.hero-buttons .button-light,
+.store-button.bricklink,
+.store-button.brickowl{
+  background:#fff!important;
+  color:#17191d!important;
+  border:1px solid #e5e7eb!important;
+  box-shadow:0 5px 14px rgba(0,0,0,.10);
+}
+.hero-buttons .button-dark:hover,
+.hero-buttons .button-light:hover,
+.store-button.bricklink:hover,
+.store-button.brickowl:hover{background:#fffdf4!important;border-color:#f0cc36!important}
+.hero-buttons .button b, .store-button b{color:#17191d!important}
+.hero-marketplace-icon{width:42px;height:42px;padding:2px;background:#fff;border-radius:50%;object-fit:contain}
+.store-button .store-logo{width:44px;height:44px;padding:2px;background:#fff;border-radius:50%;object-fit:contain}
+@media(max-width:680px){.hero-marketplace-icon{width:42px;height:42px}.store-button .store-logo{width:42px;height:42px}}
