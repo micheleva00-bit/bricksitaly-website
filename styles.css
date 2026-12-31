@@ -177,3 +177,20 @@ body{background:#fff}
 .hero-marketplace-icon{width:42px;height:42px;padding:2px;background:#fff;border-radius:50%;object-fit:contain}
 .store-button .store-logo{width:44px;height:44px;padding:2px;background:#fff;border-radius:50%;object-fit:contain}
 @media(max-width:680px){.hero-marketplace-icon{width:42px;height:42px}.store-button .store-logo{width:42px;height:42px}}
+
+/* Category strip: crisp, consistent line icons */
+.trust-strip .trust-item{display:flex;align-items:center;gap:14px;min-width:0}
+.trust-strip .trust-icon{width:38px;height:38px;flex:0 0 38px;fill:none;stroke:#17191d;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.trust-strip .trust-icon .icon-accent{fill:#f4c51c;stroke:#17191d}
+.trust-strip .trust-item span{font-weight:800;line-height:1.25}
+@media(max-width:680px){.trust-strip .trust-item{gap:10px}.trust-strip .trust-icon{width:32px;height:32px;flex-basis:32px}.trust-strip .trust-item span{font-size:12px}}
+
+
+/* v6.4: robust category icon rendering */
+section.trust-strip#selection{background:#fff!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;align-items:center!important;gap:22px!important;padding:26px clamp(20px,7vw,100px)!important;border-top:1px solid #ececec!important;border-bottom:1px solid #ececec!important}
+section.trust-strip#selection .trust-item{display:flex!important;flex-direction:row!important;align-items:center!important;gap:12px!important;min-width:0!important;font-size:14px!important;font-weight:800!important;color:#17191d!important}
+section.trust-strip#selection svg.trust-icon{display:block!important;width:42px!important;height:42px!important;min-width:42px!important;flex:0 0 42px!important;fill:none!important;stroke:#17191d!important;stroke-width:2.6!important;stroke-linecap:round!important;stroke-linejoin:round!important;overflow:visible!important}
+section.trust-strip#selection svg.trust-icon path{fill:none!important;stroke:#17191d!important;stroke-width:2.6!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+section.trust-strip#selection svg.trust-icon path.icon-accent{fill:#ffd21f!important;stroke:#17191d!important}
+section.trust-strip#selection .trust-item span{font-size:14px!important;line-height:1.25!important;font-weight:800!important}
+@media(max-width:680px){section.trust-strip#selection{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:22px 16px!important;padding:24px 20px!important}section.trust-strip#selection .trust-item{gap:9px!important;font-size:12px!important}section.trust-strip#selection svg.trust-icon{width:34px!important;height:34px!important;min-width:34px!important;flex-basis:34px!important}section.trust-strip#selection .trust-item span{font-size:12px!important}}
