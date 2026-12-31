@@ -1,29 +1,18 @@
-# BricksItaly Website — versione 3
+# BricksItaly Website v6 – Clean Showcase
 
-Sito vetrina statico, responsive e bilingue (italiano/inglese), con restyling completo e logo originale.
+Versione aggiornata della vetrina BricksItaly.
 
-## File
-- `index.html` — contenuti, struttura e metadati SEO
-- `styles.css` — grafica responsive, header centrato e componenti
-- `script.js` — selettore IT/EN con preferenza salvata e menu mobile
-- `assets/bricksitaly-logo.png` — logo originale BricksItaly
-- `assets/favicon.png` — favicon
+## Modifiche
+- Hero semplificato con il titolo “Pezzi LEGO®, minifigure e componenti selezionati”.
+- Pulsanti BrickLink e BrickOwl senza la dicitura “Vai su”, con icone marketplace.
+- Sezione “Chi siamo” con la fotografia reale delle cassettiere fornita da BricksItaly.
+- Fascia gialla “Visita i nostri negozi online” con pulsanti BrickLink e BrickOwl.
+- Icone social Instagram, YouTube, TikTok e Facebook.
+- Layout responsive e selettore italiano/inglese mantenuti.
 
-## Collegamenti
-- BrickLink: https://store.bricklink.com/mikele.00#/shop
-- BrickOwl: https://www.brickowl.com/mystore
-- Social: https://tr.ee/KeNRK5ztnn
+## Nota sulle immagini e sui collegamenti
+La fotografia delle cassettiere è quella fornita dall'utente. Non è stata inserita alcuna immagine generata di mattoncini nella hero: si potrà aggiungere una fotografia reale dell'inventario quando disponibile.
+I quattro pulsanti social puntano attualmente al Linktree BricksItaly fornito dall'utente; possono essere sostituiti con i link diretti ai singoli profili.
 
-## Pubblicazione su Render
-Creare un servizio **Static Site** collegato al repository GitHub. Impostare:
-- Branch: `main`
-- Build command: lasciare vuoto
-- Publish directory: `.`
-
-Il sito non contiene backend né necessita di un comando di build.
-
-## Nota
-Il sito è una vetrina indipendente. BrickLink, BrickOwl e LEGO sono marchi dei rispettivi proprietari.
-
-
-Design update: clean, minimal layout with the decorative hero illustration, social graphic tile and store brick decoration removed.
+## Pubblicazione
+Caricare i file della cartella nella root del repository GitHub, mantenendo la cartella `assets` e i suoi contenuti.

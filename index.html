@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#ffffff">
-  <meta property="og:title" content="BricksItaly | BricksItaly | Parts & Collecting">
+  <meta property="og:title" content="BricksItaly | LEGO® Parts & Collecting">
   <meta property="og:description" content="Pezzi LEGO®, minifigure, part-out selezionati e componenti vintage. Scopri BricksItaly.">
   <meta property="og:image" content="https://bricksitaly.it/assets/bricksitaly-logo.png">
   <meta name="description" content="BricksItaly – BricksItaly | Parts & Collecting. Scopri pezzi LEGO®, minifigure, part-out e pezzi vintage. Visita i nostri store su BrickLink e BrickOwl.">
@@ -13,7 +13,7 @@
   <link rel="alternate" hreflang="it" href="https://bricksitaly.it/">
   <link rel="alternate" hreflang="en" href="https://bricksitaly.it/?lang=en">
   <link rel="alternate" hreflang="x-default" href="https://bricksitaly.it/">
-  <title>BricksItaly | BricksItaly | Parts & Collecting</title>
+  <title>BricksItaly | LEGO® Parts & Collecting</title>
   <link rel="stylesheet" href="styles.css">
   <link rel="icon" type="image/png" href="assets/favicon.png">
 </head>
@@ -22,10 +22,10 @@
   <header class="site-header">
     <button class="mobile-menu" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
     <nav class="desktop-nav" id="primary-nav" aria-label="Navigazione principale">
-      <a href="#about" data-i18n="nav_about">Chi siamo</a>
+      <a href="#home" data-i18n="nav_home">Home</a>
       <a href="#selection" data-i18n="nav_selection">Cosa trovi</a>
-      <a href="#stores" data-i18n="nav_stores">I nostri negozi</a>
-      <a href="#social" data-i18n="nav_social">Social</a>
+      <a href="#about" data-i18n="nav_about">Chi siamo</a>
+      <a href="#contact" data-i18n="nav_contact">Contatti</a>
     </nav>
     <a class="brand brand-centered" href="#home" aria-label="BricksItaly – Home">
       <img class="brand-logo" src="assets/bricksitaly-logo.png" alt="Logo originale BricksItaly">
@@ -42,74 +42,59 @@
   <main>
     <section class="hero" id="home">
       <div class="hero-copy">
-        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="eyebrow">IL MONDO DEI MATTONCINI, SENZA LIMITI</span></div>
-        <h1 data-i18n-html="hero_title">Trova il pezzo giusto.<br><em>Costruisci</em> qualcosa di unico.</h1>
-        <p class="hero-lead" data-i18n="hero_text">Pezzi LEGO®, minifigure, part-out selezionati e componenti vintage. Scopri BricksItaly e visita i nostri negozi online.</p>
+        <h1 data-i18n-html="hero_title">Pezzi LEGO®, minifigure<br>e componenti selezionati.</h1>
+        <span class="hero-underline" aria-hidden="true"></span>
+        <p class="hero-lead" data-i18n="hero_text">Scopri la nostra selezione su BrickLink e BrickOwl: pezzi singoli, part-out, vintage e rari.</p>
         <div class="hero-buttons">
-          <a class="button button-dark" href="https://store.bricklink.com/mikele.00#/shop" target="_blank" rel="noopener noreferrer"><img class="marketplace-icon hero-marketplace-icon" src="assets/bricklink-mark.svg" alt=""><span data-i18n="bricklink_btn">Visita BrickLink</span><b>↗</b></a>
-          <a class="button button-light" href="https://www.brickowl.com/mystore" target="_blank" rel="noopener noreferrer"><img class="marketplace-icon hero-marketplace-icon" src="assets/brickowl-mark.svg" alt=""><span data-i18n="brickowl_btn">Visita BrickOwl</span><b>↗</b></a>
+          <a class="button button-dark" href="https://store.bricklink.com/mikele.00#/shop" target="_blank" rel="noopener noreferrer"><img class="marketplace-icon hero-marketplace-icon" src="assets/bricklink-mark.svg" alt=""><span>BrickLink</span><b aria-hidden="true">↗</b></a>
+          <a class="button button-light" href="https://www.brickowl.com/mystore" target="_blank" rel="noopener noreferrer"><img class="marketplace-icon hero-marketplace-icon" src="assets/brickowl-mark.svg" alt=""><span>BrickOwl</span><b aria-hidden="true">↗</b></a>
         </div>
-        <div class="hero-note"><span class="tiny-stud"></span><span data-i18n="hero_note">Due marketplace. Un'unica passione per i mattoncini.</span></div>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Highlights">
+    <section class="trust-strip" id="selection" aria-label="Highlights">
       <div><b>01</b><span data-i18n="strip_1">Pezzi LEGO®</span></div>
       <div><b>02</b><span data-i18n="strip_2">Minifigure</span></div>
       <div><b>03</b><span data-i18n="strip_3">Part-out selezionati</span></div>
       <div><b>04</b><span data-i18n="strip_4">Vintage & Pat Pend</span></div>
     </section>
 
-    <section class="section about-section" id="about">
-      <div class="section-kicker" data-i18n="about_kicker">BENVENUTI DA BRICKSITALY</div>
-      <div class="about-grid">
-        <h2 data-i18n-html="about_title">La passione per i dettagli<br><em>fa la differenza.</em></h2>
-        <div>
-          <p data-i18n="about_text">BricksItaly nasce dalla passione per il mondo LEGO® e dalla cura per ogni singolo componente. Qui puoi scoprire una selezione di pezzi, minifigure e articoli per completare, personalizzare o dare nuova vita alle tue costruzioni.</p>
-          <a class="text-link" href="#stores"><span data-i18n="about_link">Scopri i nostri negozi</span> <b>↗</b></a>
-        </div>
+    <section class="about-section" id="about">
+      <div class="about-photo-wrap"><img class="about-photo" src="assets/brick-drawers-real.jpg" alt="Cassettiere con componenti LEGO suddivisi per colore"></div>
+      <div class="about-copy">
+        <div class="section-kicker" data-i18n="about_kicker">CHI SIAMO</div>
+        <h2>BricksItaly</h2>
+        <span class="about-underline" aria-hidden="true"></span>
+        <p data-i18n="about_text">Nasce dalla passione per il mondo LEGO® e dalla cura per ogni singolo componente. Selezioniamo, cataloghiamo e rendiamo disponibili pezzi e minifigure per collezionisti, costruttori e appassionati.</p>
       </div>
     </section>
 
-    <section class="section selection-section" id="selection">
-      <div class="section-heading">
-        <div><div class="section-kicker" data-i18n="selection_kicker">COSA PUOI TROVARE</div><h2 data-i18n="selection_title">Cosa trovi da BricksItaly</h2></div>
-        <p data-i18n="selection_intro">Un assortimento pensato per chi costruisce, colleziona e cerca quel componente speciale.</p>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card feature-yellow"><div class="feature-number">01 / PARTS</div><div class="feature-icon">▦</div><h3 data-i18n="feature_1_title">Pezzi LEGO®</h3><p data-i18n="feature_1_text">Componenti nuovi e usati per completare le tue costruzioni.</p><span class="feature-arrow">↗</span></article>
-        <article class="feature-card feature-white"><div class="feature-number">02 / MINIFIGURES</div><div class="feature-icon">☺</div><h3 data-i18n="feature_2_title">Minifigure</h3><p data-i18n="feature_2_text">Personaggi, parti e accessori per arricchire la tua collezione.</p><span class="feature-arrow">↗</span></article>
-        <article class="feature-card feature-dark"><div class="feature-number">03 / PART-OUT</div><div class="feature-icon">▤</div><h3 data-i18n="feature_3_title">Part-out selezionati</h3><p data-i18n="feature_3_text">Selezioni di componenti provenienti da set scelti.</p><span class="feature-arrow">↗</span></article>
-        <article class="feature-card feature-white"><div class="feature-number">04 / VINTAGE</div><div class="feature-icon">✧</div><h3 data-i18n="feature_4_title">Pezzi storici</h3><p data-i18n="feature_4_text">Una selezione di elementi vintage, inclusi pezzi Pat Pend.</p><span class="feature-arrow">↗</span></article>
-      </div>
-    </section>
 
-    <section class="stores-section" id="stores">
-      <div class="stores-inner">
-        <div class="section-kicker" data-i18n="stores_kicker">ACQUISTA DOVE PREFERISCI</div>
-        <h2 data-i18n-html="stores_title">BricksItaly ti aspetta<br><em>sui marketplace.</em></h2>
-        <p data-i18n="stores_text">Visita i nostri store per consultare il catalogo aggiornato, verificare disponibilità e condizioni degli articoli e completare il tuo ordine.</p>
+
+    <section class="marketplace-social" id="contact">
+      <div class="marketplace-callout" id="stores">
+        <h2 data-i18n="stores_title">Visita i nostri negozi online</h2>
+        <p data-i18n="stores_text">Scopri l'intero catalogo e le ultime novità su BrickLink e BrickOwl.</p>
         <div class="store-buttons">
-          <a class="store-button bricklink" href="https://store.bricklink.com/mikele.00#/shop" target="_blank" rel="noopener noreferrer"><img class="store-logo marketplace-icon" src="assets/bricklink-mark.svg" alt=""><span><strong>BrickLink</strong><small data-i18n="store_bl_sub">Apri lo store BricksItaly</small></span><b>↗</b></a>
-          <a class="store-button brickowl" href="https://www.brickowl.com/mystore" target="_blank" rel="noopener noreferrer"><img class="store-logo marketplace-icon" src="assets/brickowl-mark.svg" alt=""><span><strong>BrickOwl</strong><small data-i18n="store_bo_sub">Apri lo store BricksItaly</small></span><b>↗</b></a>
+          <a class="store-button bricklink" href="https://store.bricklink.com/mikele.00#/shop" target="_blank" rel="noopener noreferrer"><img class="store-logo marketplace-icon" src="assets/bricklink-mark.svg" alt=""><strong>BrickLink</strong><b aria-hidden="true">↗</b></a>
+          <a class="store-button brickowl" href="https://www.brickowl.com/mystore" target="_blank" rel="noopener noreferrer"><img class="store-logo marketplace-icon" src="assets/brickowl-mark.svg" alt=""><strong>BrickOwl</strong><b aria-hidden="true">↗</b></a>
         </div>
-        <div class="store-footnote" data-i18n="store_note">Cataloghi, disponibilità e condizioni sono gestiti direttamente sulle rispettive piattaforme.</div>
       </div>
-        </section>
-
-    <section class="section social-section" id="social">
-      <div class="social-copy">
-        <div class="section-kicker" data-i18n="social_kicker">SEGUI BRICKSITALY</div>
-        <h2 data-i18n-html="social_title">Mattoncino dopo<br><em>mattoncino.</em></h2>
-        <p data-i18n="social_text">Seguici sui social per novità, selezioni, curiosità dal mondo LEGO® e aggiornamenti da BricksItaly.</p>
-        <a class="button button-dark" href="https://tr.ee/KeNRK5ztnn" target="_blank" rel="noopener noreferrer"><span data-i18n="social_btn">Scopri i nostri social</span><b>↗</b></a>
+      <div class="social-callout" id="social">
+        <h2 data-i18n="social_title">Seguici sui social</h2>
+        <div class="social-icons" aria-label="Social BricksItaly">
+          <a class="social-icon instagram" href="https://tr.ee/KeNRK5ztnn" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="social-dot" cx="17.5" cy="6.8" r="1"/></svg></a>
+          <a class="social-icon youtube" href="https://tr.ee/KeNRK5ztnn" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path class="social-cut" d="M10 9l5 3-5 3z"/></svg></a>
+          <a class="social-icon tiktok" href="https://tr.ee/KeNRK5ztnn" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3v11.2a4.2 4.2 0 1 1-3.2-4.1v3.2a1.2 1.2 0 1 0 .2.9V3h3c.3 2.4 1.7 3.8 4 4.1v3.1A8 8 0 0 1 14 8.5"/></svg></a>
+          <a class="social-icon facebook" href="https://tr.ee/KeNRK5ztnn" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h2.7l.4-3H14V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.8-.1-1.7-.2-2.6-.2-2.6 0-4.4 1.6-4.4 4.5V10H7.5v3h2.8v8z"/></svg></a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
     <a class="brand footer-brand" href="#home"><img class="brand-logo" src="assets/bricksitaly-logo.png" alt="Logo originale BricksItaly"></a>
-    <div class="footer-links"><a href="#about" data-i18n="nav_about">Chi siamo</a><a href="#stores" data-i18n="nav_stores">I nostri store</a><a href="https://tr.ee/KeNRK5ztnn" target="_blank" rel="noopener noreferrer" data-i18n="nav_social">Social</a></div>
+    <div class="footer-links"><a href="#about" data-i18n="nav_about">Chi siamo</a><a href="#stores" data-i18n="nav_stores">Negozi</a><a href="#social" data-i18n="nav_social">Social</a></div>
     <p>© <span id="year"></span> BricksItaly. <span data-i18n="footer_rights">Tutti i diritti riservati.</span></p>
     <small data-i18n="disclaimer">BricksItaly è un negozio indipendente e non è affiliato né approvato da LEGO®.</small>
   </footer>
